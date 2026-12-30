@@ -1,0 +1,36 @@
+name: Update feed
+on:
+  push:
+    paths: [build_feed.py, .github/workflows/feed.yml]
+  workflow_dispatch:
+  schedule:
+    # Times are UTC; Dubai is UTC+4. GitHub often starts scheduled runs late, so several start early and
+    # the first one waits for the 07:00 Dubai bulletin. Later ones stop at once if the feed is out.
+    - cron: "47 1 * * *"
+    - cron: "17 2 * * *"
+    - cron: "41 2 * * *"
+    - cron: "3 3 * * *"
+    - cron: "23 3 * * *"
+    - cron: "53 3 * * *"
+    - cron: "33 4 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: feed
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 build_feed.py ${{ github.event_name == 'schedule' && 'wait' || '' }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update feed"
+          git pull --rebase
+          git push
