@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>أخبار الصباح</title>
+<link>https://github.com/OmarEAbdelaal/morning-news</link>
+<language>ar</language>
+<description>قائمة شخصية تشير إلى نشرات الجزيرة والشرق الأوسط وبي بي سي عربي على خوادمها الأصلية. الحقوق لأصحابها.</description>
+<itunes:author>أخبار الصباح</itunes:author>
+<itunes:block>Yes</itunes:block>
+<item>
+<title>الشرق الأوسط: تأكيد سعودي على مواجهة الاعتداءات الآثمة</title>
+<guid isPermaLink="false">https://api.spreaker.com/episode/77302459</guid>
+<pubDate>Wed, 30 Dec 2026 05:30:24 +0000</pubDate>
+<itunes:duration>641</itunes:duration>
+<enclosure url="https://api.spreaker.com/download/episode/77302459/30_dec_2026a.mp3" length="25615680" type="audio/mpeg"/>
+</item>
+<item>
+<title>الجزيرة: موجز الأخبار | تصريحات ترمب تتصدر المشهد مع تصعيد بهرمز وتحركات عراقية</title>
+<guid isPermaLink="false">c763075c-4aad-41f6-b17b-b530005aaf40</guid>
+<pubDate>Wed, 30 Dec 2026 05:29:24 +0000</pubDate>
+<itunes:duration>170</itunes:duration>
+<enclosure url="https://traffic.omny.fm/d/clips/9c074afa-3313-47e8-b802-a9f900789975/39b6c830-709a-4d93-96aa-ad0b016b412b/c763075c-4aad-41f6-b17b-b530005aaf40/audio.mp3?utm_source=Podcast&amp;in_playlist=13dae36f-3099-43f1-8fc8-ad0b016bb390" length="2765526" type="audio/mpeg"/>
+</item>
+</channel>
+</rss>
